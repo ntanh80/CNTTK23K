@@ -1,0 +1,15 @@
+# Hệ điều hành
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Trình soạn thảo / IDE
+.vscode/
+.idea/
+*.swp
+
+# Claude Code — cấu hình cục bộ (không chia sẻ)
+.claude/settings.local.json
+
+# Log
+*.log
